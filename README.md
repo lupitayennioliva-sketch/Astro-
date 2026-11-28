@@ -19,9 +19,8 @@ Aplicación web desarrollada en equipo que consume la API pública Fake Store AP
 4. Genera la versión de producción con `npm run build` o revísala con `npm run preview`.
 
 ## Capturas
-- **Catálogo y filtro por texto:** *(Sube tu captura a una carpeta `capturas/` en el repo y enlázala aquí, por ejemplo: `![Catálogo](./capturas/catalogo.png)`)*
-- **Detalle de producto (`/producto/[id]`):** *(Enlaza aquí tu captura de la vista de detalle)*
-- **Resultados de Lighthouse / compilación:** *(Enlaza aquí tu captura de métricas)*
+![Catálogo y filtro](./imagenes/catalogo.png)
+![Resultados de Lighthouse](./imagenes/lighthouse.png)
 
 ## Métricas
 
